@@ -15,8 +15,8 @@
       "filterable": 1,
       "ext": {
         "home": {
-          "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
-          "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
+          "douban": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/douban.json",
+          "tmdb": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/tmdb.json"
         }
       }
     },
@@ -37,7 +37,7 @@
       "style": {
         "type": "list"
       },
-      "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json"
+      "ext": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/share.json"
     },
     {
       "key": "ALLLive",
@@ -94,7 +94,7 @@
           "https://www.wogg.live",
           "http://woggpan.xxooo.cf"
         ],
-        "filter": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260320/oOf4/wogg.json"
+        "filter": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/wogg.json"
       }
     },
     {
@@ -1166,7 +1166,7 @@
       "indexs": 0,
       "searchable": 1,
       "filterable": 1,
-      "ext": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260715/bf45/fishdrive.json"
+      "ext": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/fishdrive.json"
     },
     {
       "key": "Wallpaper",
