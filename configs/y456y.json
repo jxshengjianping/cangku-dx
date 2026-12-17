@@ -15,8 +15,8 @@
       "filterable": 1,
       "ext": {
         "home": {
-          "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
-          "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
+          "douban": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/douban.json",
+          "tmdb": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/home/tmdb.json"
         }
       }
     },
