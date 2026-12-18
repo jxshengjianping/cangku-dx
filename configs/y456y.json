@@ -1183,7 +1183,7 @@
     ],
     "lives": [
    {
-      "name":"建平",
+      "name":"建平 电信",
       "type":0,
       "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
