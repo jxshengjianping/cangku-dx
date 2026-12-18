@@ -44,22 +44,22 @@
         },
         {
             "key": "快映fox",
-            "name": "快映 • APP",
-            "type": 3,
+            "名称": "快映 • APP",
+            "类型": 3,
             "api": "csp_AppFox",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
+            "可搜索的": 1,
+            "快速搜索": 1,
+            "可筛选": 0,
             "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
         },
         {
             "key": "一起影视",
-            "name": "一起 • APP",
-            "type": 3,
+            "名称": "一起 • APP",
+            "类型": 3,
             "api": "csp_AppYQK",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
+            "可搜索的": 1,
+            "快速搜索": 1,
+            "可筛选": 0
         },
         {
             "key": "咕噜",
@@ -1405,9 +1405,9 @@
    {
       "name":"建平",
       "type":0,
-      "url":"https://ghfast.top/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/sjpzbywl.txt",
+      "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo":"https://ghfast.top/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/assets/icons/{name}.png",
+      "logo":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/assets/icons/{name}.png",
       "timeout":5
       }
     ],
