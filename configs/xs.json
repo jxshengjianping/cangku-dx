@@ -1405,7 +1405,7 @@
     {
       "name": "建平 电信",
       "type": 0,
-      "url": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/sjpzbywl.txt",
+      "url": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/sjpzbywl.m3u",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
       "logo": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/{name}.png",
       "timeout": 5
