@@ -1187,7 +1187,15 @@
       "type":0,
       "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/assets/icons/{name}.png",
+      "logo":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/icons/{name}.png",
+      "timeout":5
+      },
+   {
+      "name":"建平 M3U台标",
+      "type":0,
+      "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/live.m3u",
+      "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
+      "logo":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-dx/master/assets/icons/{name}.png",
       "timeout":5
       }
     ],
