@@ -1407,7 +1407,6 @@
       "type": 0,
       "url": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/{name}.png",
       "timeout": 5
     }
   ],
