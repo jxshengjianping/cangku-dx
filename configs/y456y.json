@@ -1187,6 +1187,7 @@
       "type": 0,
       "url": "https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
+      "logo": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/{name}.png",
       "timeout": 5
     }
   ],
