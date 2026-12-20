@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="江西都市频道" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="江西",江西都市频道
+#EXTINF:-1 tvg-name="江西都市" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="江西",江西都市频道
 http://115.153.254.81/PLTV/88888888/224/3221227069/94448631.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西都市频道" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="江西",江西都市频道
+#EXTINF:-1 tvg-name="江西都市" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="江西",江西都市频道
 rtsp://118.212.169.134/PLTV/88888888/224/3221227290/10000100000000060000000001722654_0.smil?jxdx
 #EXTINF:-1 tvg-name="江西卫视" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
 http://115.153.254.81/PLTV/88888888/224/3221226656/46275837.smil/index.m3u8?fmt=ts2hls
@@ -13,43 +13,43 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=jxwshd&usign=InbxNEsiI7mcRnFAOtOR2w
 http://38.75.136.137:82/live2/jxtv.m3u8?id=jxwshd&usign=InbxNEsiI7mcRnFAOtOR2w
 #EXTINF:-1 tvg-name="江西卫视" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=jxwshd&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 http://115.153.254.81/PLTV/88888888/224/3221226946/70055407.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 http://115.153.254.81/PLTV/88888888/224/3221226717/53707446.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 rtsp://118.212.169.134/PLTV/88888888/224/3221227092/10000100000000060000000000610996_0.smil?jxdx
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 rtsp://118.212.169.134/PLTV/88888888/224/3221226950/10000100000000060000000000527277_0.smil?jxdx
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv3&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv3&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
+#EXTINF:-1 tvg-name="江西经济" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",江西经济生活
 http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv3&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
+#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
 http://115.153.254.81/PLTV/88888888/224/3221226708/53213097.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
+#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
 rtsp://118.212.169.134/PLTV/88888888/224/3221226948/10000100000000060000000000527279_0.smil?jxdx
-#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
+#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
 http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv5&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
+#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv5&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
+#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" group-title="江西",江西公共农业
 http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv5&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 http://115.153.254.81/PLTV/88888888/224/3221226938/68733921.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 http://115.153.254.81/PLTV/88888888/224/3221226724/53707450.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 rtsp://118.212.169.134/PLTV/88888888/224/3221226947/10000100000000060000000000527280_0.smil?jxdx
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 rtsp://118.212.169.134/PLTV/88888888/224/3221227089/10000100000000060000000000582672_0.smil?jxdx
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv6&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv6&usign=InbxNEsiI7mcRnFAOtOR2w
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="江西",江西少儿家庭
 http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=InbxNEsiI7mcRnFAOtOR2w
 #EXTINF:-1 tvg-name="江西新闻" group-title="江西" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png",江西新闻
 http://115.153.254.81/PLTV/88888888/224/3221226650/53190437.smil/index.m3u8?fmt=ts2hls
@@ -413,9 +413,9 @@ http://61.136.172.236:9901/tsfile/live/0016_1.m3u8
 http://115.153.254.81/PLTV/88888888/224/3221226976/85722488.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CCTV5%2B.png",CCTV5+
 rtsp://115.153.254.81/PLTV/88888888/224/3221226976/85722488.smil
-#EXTINF:-1 tvg-name="CCTV4中文国际欧洲" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CCTV4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%E6%AC%A7%E6%B4%B2.png" group-title="央视",CCTV4中文国际欧洲
+#EXTINF:-1 tvg-name="CCTV4EUO" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CCTV4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%E6%AC%A7%E6%B4%B2.png" group-title="央视",CCTV4中文国际欧洲
 http://115.153.254.81/PLTV/88888888/224/3221226964/77799053.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV4中文国际美洲" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CCTV4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%E7%BE%8E%E6%B4%B2.png" group-title="央视",CCTV4中文国际美洲
+#EXTINF:-1 tvg-name="CCTV4AME" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CCTV4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%E7%BE%8E%E6%B4%B2.png" group-title="央视",CCTV4中文国际美洲
 http://115.153.254.81/PLTV/88888888/224/3221226962/77799052.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png",怀旧剧场
 http://115.153.254.81/PLTV/88888888/224/3221226996/86128881.smil/index.m3u8?fmt=ts2hls
@@ -679,19 +679,19 @@ http://107.150.60.122/live/chchd.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chchd
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png",CHC影迷电影
 http://198.204.228.26/live/chchd.m3u8
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
 http://115.153.254.81/PLTV/88888888/224/3221226959/86128800.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
 http://107.150.60.122/live/chcjt.m3u8
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
 http://198.204.228.26/live/chcjt.m3u8
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭电影" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",CHC家庭影院
 http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="爱上4K" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E7%88%B1%E4%B8%8A4K.png",爱上4K
+#EXTINF:-1 tvg-name="CCTV4K" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E7%88%B1%E4%B8%8A4K.png",爱上4K
 http://115.153.254.81/PLTV/88888888/224/3221227025/86502164.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="爱上4K" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E7%88%B1%E4%B8%8A4K.png",爱上4K
+#EXTINF:-1 tvg-name="CCTV4K" group-title="央视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E7%88%B1%E4%B8%8A4K.png",爱上4K
 https://vip.ffzy-play2.com/20221019/50_7eedcf07/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
 http://115.153.254.81/PLTV/88888888/224/3221226656/46275837.smil/index.m3u8?fmt=ts2hls
@@ -929,15 +929,15 @@ http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
 http://222.89.19.16:808/hls/51/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
 http://115.153.254.81/PLTV/88888888/224/3221226933/70442779.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
 https://kavencat01.kodview.com/live/hnntv.php?id=hnws
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
 http://222.89.19.83:808/hls/57/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
 http://110.72.84.47:808/hls/1/index.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
 http://115.153.254.81/PLTV/88888888/224/3221227039/87447727.smil/index.m3u8?fmt=ts2hls
@@ -1057,9 +1057,9 @@ https://srs.iyb983.cn:443/video/CYS/index.m3u8
 http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 #EXTINF:-1 tvg-name="康巴卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png",内蒙古蒙语卫视
+#EXTINF:-1 tvg-name="内蒙蒙语卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png",内蒙古蒙语卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png",内蒙古蒙语卫视
+#EXTINF:-1 tvg-name="内蒙蒙语卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png",内蒙古蒙语卫视
 http://61.138.99.166:10080/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="安多卫视" group-title="卫视" tvg-logo="https://cnb.cool/shengjianping/cangku-dx/-/git/raw/master/assets/icons/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png",安多卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=InbxNEsiI7mcRnFAOtOR2w
